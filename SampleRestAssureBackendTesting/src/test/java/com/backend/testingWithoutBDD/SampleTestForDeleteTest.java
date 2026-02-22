@@ -1,0 +1,20 @@
+package com.backend.testingWithoutBDD;
+
+import org.testng.annotations.Test;
+
+import io.restassured.RestAssured;
+import io.restassured.response.Response;
+
+public class SampleTestForDeleteTest {
+	
+	@Test
+	public void deleteFromServer() {
+		
+		Response res = RestAssured.delete("http://49.249.28.218:8091/project/NH_PROJ_32265");
+		
+		res.then().log().all();
+		
+		
+	}
+
+}
